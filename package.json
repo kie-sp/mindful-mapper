@@ -13,7 +13,7 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.26.0",
     "dotenv": "^17.2.4",
-    "mongodb": "^7.1.0",
+    "mongodb": "^7.9.0",
     "pg": "^8.18.0",
     "xlsx": "^0.18.5",
     "zod": "^4.3.6"
